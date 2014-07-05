@@ -1,4 +1,4 @@
-# Intro
+## Intro
 
 I've spent some time the last week(s) cleaning up the orogen_loaders branch and making sure that all test suites pass fine.
 
@@ -16,6 +16,6 @@ Among the structural changes and the unit testing, there is also some optimizati
 
 Given that I am doing that on my spare time (of which I have little), don't expect a by-the-minute hand-holding from me. You are warned.
 
-# Backward-incompatible changes
+## Backward-incompatible changes
 
  * type names need to be well-formed, i.e. need to be full paths (starting with /), no spaces, including the types in containers (i.e. std/vector<double> need to be written /std/vector</double>). No C++ type names are allowed.
